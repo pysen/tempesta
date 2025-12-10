@@ -10,6 +10,8 @@ use std::path::PathBuf;
 #[derive(Serialize, Deserialize)]
 pub struct Config {
   pub git: bool,
+  pub pull_before_push: Option<bool>,
+  pub rebase_on_pull: Option<bool>,
   pub remote: Option<String>,
   pub dir: String,
 }
